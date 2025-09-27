@@ -1,4 +1,4 @@
-package com.jaqs.springcoredemo;
+package com.jaqs.springcoredemo.common;
 
 public interface Coach {
 
